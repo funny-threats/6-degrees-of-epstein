@@ -1,0 +1,13 @@
+{
+  "name": "epstein-investigation-board-vercel",
+  "version": "4.0.0",
+  "description": "100% Client-Side Investigation Board - Fully Vercel Compatible - No API Calls",
+  "scripts": {
+    "dev": "serve .",
+    "build": "echo 'Build complete - Static files ready'",
+    "start": "serve ."
+  },
+  "keywords": ["investigation", "research", "vercel", "static", "client-side"],
+  "author": "",
+  "license": "MIT"
+}
